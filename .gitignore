@@ -38,3 +38,9 @@ bin/
 
 ### Mac OS ###
 .DS_Store
+
+###specifics###
+gradle/
+gradlew
+gradlew.bat
+**/main/java/**/puzzleInput.txt
